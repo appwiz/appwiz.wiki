@@ -1,1 +1,1 @@
-Welcome to the wiki!
+Nothing to see here. 
